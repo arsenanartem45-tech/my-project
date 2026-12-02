@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #080808;
+    background: #f7f7f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: calc(100% - 140px);
+    max-width: 1480px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    min-height: 150px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo,
+.logo img {
+    display: block;
+    width: 140px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.navigation a {
+    color: #262626;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.search-form {
+    display: flex;
+    width: 350px;
+    height: 46px;
+    align-items: center;
+    padding: 0 14px 0 20px;
+    border: 1px solid #d8d8d8;
+    border-radius: 30px;
+}
+
+.search-form input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.search-button {
+    width: 25px;
+    height: 25px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.search-button img {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
+.hero {
+    display: flex;
+    min-height: calc(100vh - 150px);
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 65px;
+}
+
+.hero-copy {
+    width: 38%;
+}
+
+.hero-copy h1 {
+    margin-bottom: 10px;
+    font-size: 108px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+
+.hero-copy h1 span {
+    color: #c6c6c6;
+}
+
+.hero-copy p {
+    max-width: 430px;
+    margin-bottom: 28px;
+    color: #444;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    line-height: 1.35;
+}
+
+.shop-button {
+    display: inline-block;
+    min-width: 277px;
+    padding: 13px 32px;
+    border-radius: 32px;
+    color: #fff;
+    background: #ed1018;
+    box-shadow: 0 4px 5px #0000002b;
+    font-size: 27px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.main-shoe {
+    display: flex;
+    width: 51%;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-shoe img {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+}
+
+.shoe-options {
+    display: flex;
+    width: 8%;
+    flex-direction: column;
+    align-items: center;
+    gap: 42px;
+}
+
+.shoe-option {
+    display: flex;
+    width: 84px;
+    height: 84px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid #d5d5d5;
+    border-radius: 50%;
+}
+
+.shoe-option img {
+    width: 85%;
+    height: 70%;
+    object-fit: contain;
+}
+
+@media (max-width: 1000px) {
+    .container {
+        width: calc(100% - 64px);
+    }
+
+    .header {
+        min-height: 120px;
+        flex-wrap: wrap;
+    }
+
+    .navigation {
+        gap: 20px;
+    }
+
+    .navigation a {
+        font-size: 15px;
+    }
+
+    .search-form {
+        width: 240px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 120px);
+        gap: 12px;
+    }
+
+    .hero-copy {
+        width: 40%;
+    }
+
+    .hero-copy h1 {
+        font-size: 76px;
+    }
+
+    .hero-copy p {
+        font-size: 15px;
+    }
+
+    .shop-button {
+        min-width: 230px;
+        font-size: 21px;
+    }
+
+    .main-shoe {
+        width: 48%;
+    }
+
+    .shoe-options {
+        width: 10%;
+        gap: 24px;
+    }
+
+    .shoe-option {
+        width: 75px;
+        height: 75px;
+    }
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: calc(100% - 36px);
+    }
+
+    .header {
+        min-height: 0;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 24px 0;
+    }
+
+    .logo,
+    .logo img {
+        width: 95px;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .navigation a {
+        font-size: 14px;
+    }
+
+    .search-form {
+        width: calc(100% - 115px);
+        height: 44px;
+    }
+
+    .hero {
+        min-height: 0;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding-top: 40px;
+        padding-bottom: 55px;
+    }
+
+    .hero-copy {
+        width: 100%;
+    }
+
+    .hero-copy h1 {
+        font-size: 64px;
+    }
+
+    .hero-copy p {
+        max-width: 390px;
+    }
+
+    .shop-button {
+        min-width: 220px;
+        padding: 13px 25px;
+        font-size: 20px;
+    }
+
+    .main-shoe {
+        width: calc(100% - 85px);
+    }
+
+    .shoe-options {
+        width: 65px;
+        gap: 16px;
+    }
+
+    .shoe-option {
+        width: 60px;
+        height: 60px;
+    }
+}
